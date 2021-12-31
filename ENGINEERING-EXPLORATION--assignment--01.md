@@ -1,7 +1,7 @@
 
 |#  Sl.no|# project/idea|# function/work|# components|# mechanism|link|# Team member roll number&name|
 |-----|------------|--------------|----------|---------|----|------------------------------|
-|01 |solstice|1.it turns time in to a moving piece of art.
+|01 |solstice clock|1.it turns time in to a moving piece of art.
 |   |         |2. it breaths in and out over a 12 hours period.
 |    |        |3.it gradually and closing like a flower .
 |     |      |4.The clock face is at its largest when the sun is higer in the sky (12 o clock ) .
